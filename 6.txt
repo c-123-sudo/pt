@@ -1,0 +1,11 @@
+nmap -sV -p 21 192.168.56.102
+msfconsole
+search type:auxiliary ftp
+use auxiliary/scanner/ftp/ftp_version
+set RHOSTS 192.168.56.102
+set RPORT 21
+run
+use auxiliary/scanner/ftp/anonymous
+set RHOSTS 192.168.56.102
+set RPORT 21
+run

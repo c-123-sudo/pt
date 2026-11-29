@@ -1,0 +1,8 @@
+nmap -sV -p 139,445 192.168.56.102
+msfconsole
+search smb_version
+use auxiliary/scanner/smb/smb_version
+show options
+set RHOSTS 192.168.56.102
+show options
+run

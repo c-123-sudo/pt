@@ -1,0 +1,12 @@
+sudo nmap -sS -p 1-1000 192.168.56.102
+sudo nmap -sS -p 1-1000 -oN nmap_results.txt 192.168.56.102
+cat nmap_results.txt
+msfconsole
+search portscan/tcp
+use auxiliary/scanner/portscan/tcp
+set RHOSTS 192.168.56.102
+set PORTS 1-1000
+set THREADS 10
+show options
+run
+time sudo nmap -sS -p 1-1000 192.168.56.102

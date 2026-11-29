@@ -1,0 +1,4 @@
+nmap -sn 192.168.56.0/24
+sudo nmap -sS 192.168.56.102
+nmap -sT 192.168.56.102
+sudo nmap -sU --top-ports 20 192.168.56.102
